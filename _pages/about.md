@@ -12,7 +12,6 @@ redirect_from:
 
 ## Profile
 * **Name** : 최휘윤 (CHOI HWIYOON)
-* **Tel** : 010-5623-1045
 * **E-mail** : hwiyoon01@naver.com
 * **Github** : [github.com/hwiyoon20010309](https://github.com/hwiyoon20010309)
 
